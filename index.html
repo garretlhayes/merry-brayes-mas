@@ -53,7 +53,7 @@ h2{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(32px,4.4vw,4
 @media(max-width:600px){.ev,.drive{grid-template-columns:minmax(0,1fr)}.t{font-size:19px}.patches{grid-template-columns:minmax(0,1fr);gap:12px}.big{padding:14px}}
 @media(prefers-reduced-motion:reduce){.patch{transition:none}}
 </style>
-<style>body{margin:0}img{max-width:100%}</style>
+<style>body{margin:0}img{max-width:100%}.patch .f{display:block;margin-top:8px;padding-top:8px;border-top:2px dotted #e3c9c9;color:#14231c;font-size:14px;font-weight:800}.patch .f em{font-style:normal;font-size:20px;display:block;line-height:1.2}.wx{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 16px;max-width:640px}.wx .i{font-size:34px;line-height:1}.wx b{display:block;font-size:20px;font-weight:900}.wx small{display:block;font-size:15px;font-weight:700;color:var(--soft)}</style>
 </head>
 <body>
 
@@ -63,22 +63,22 @@ h2{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(32px,4.4vw,4
     <h1>Merry Brayes-mas</h1>
     <p class="sub">Saturday, Dec 19 to Monday, Dec 21</p>
     <nav class="patches" aria-label="Jump to a day">
-      <a class="patch" href="#sat"><b>Saturday</b><span>Lasers and lake lights</span></a>
-      <a class="patch" href="#sun"><b>Sunday</b><span>ICE! and real snow</span></a>
-      <a class="patch" href="#mon"><b>Monday</b><span>PJs and presents</span></a>
+      <a class="patch" href="#sat"><b>Saturday</b><span>Lasers and lake lights</span><span class="f"><em>🌧️ 56&deg; / 40&deg;</em>Showers</span></a>
+      <a class="patch" href="#sun"><b>Sunday</b><span>ICE! and real snow</span><span class="f"><em>⛅ 61&deg; / 41&deg;</em>Partly cloudy</span></a>
+      <a class="patch" href="#mon"><b>Monday</b><span>PJs and presents</span><span class="f"><em>🌡️ 65&deg; / 48&deg;</em>Mild</span></a>
     </nav>
     <p class="who">We are SO glad you're here! Three days, one ice slide, a whole lot of twinkle lights, and presents at the end. Here's the plan.</p>
   </div>
 </header>
 
 <main id="days"></main>
-<p class="foot pad">Drive times are estimates, so check Maps before heading out. Merry Christmas!</p>
+<p class="foot pad">Forecast from Weather Underground for Georgetown, TX, as of Dec 11, so it may change. Drive times are estimates, so check Maps before heading out. Merry Christmas!</p>
 
 <script>
 {
 const car='<svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M3 7l2.5-4.5h9L18 7h2v4h-2.2a2.2 2.2 0 0 1-4.4 0H8.6a2.2 2.2 0 0 1-4.4 0H2V7z" fill="currentColor"/></svg>';
 const days=[
-{id:'sat',name:'Saturday, Dec 19',note:'The crew lands at sunrise, we fuel up on pancakes, rest up, then go full speed: a game arena, a playground dinner, and holiday lights on the lake.',c:'var(--red)',g:'#ff5a6a',items:[
+{id:'sat',wx:['🌧️','High 56° / Low 40°, showers','Rain jackets for Lights on the Lake, plus a warm layer for after dark.'],name:'Saturday, Dec 19',note:'The crew lands at sunrise, we fuel up on pancakes, rest up, then go full speed: a game arena, a playground dinner, and holiday lights on the lake.',c:'var(--red)',g:'#ff5a6a',items:[
 ['6:25 am','d','Drive to the airport (AUS)'],
 ['7:05 am','e','Mary Kate, Merritt and Evie land!','Big hugs at the curb. Southwest flight WN 3135 is due at 7:05 am. We’ll check the flight status before we leave, so nobody waits around.',null,['Austin airport (AUS)']],
 ['7:30 am','d','Drive to Denny’s in Hutto on the SH 130 toll road'],
@@ -90,7 +90,7 @@ const days=[
 ['5:15 pm','e','Tex-Mex dinner at Flores','Big plates of Tex-Mex, plus a big playground right outside, so the kids can run off the rest of their energy while the grown-ups finish dinner.',null,['8300 N FM 620, Austin']],
 ['6:30 pm','d','Drive to Volente Beach'],
 ['7:00 pm','s','Holiday Lights on the Lake','We’re heading to Volente Beach on Lake Travis for Holiday Shores, an evening of holiday lights by the water. Bundle up, grab a hand to hold, and take it all in. It’s the perfect first-night tradition.','Bring a jacket. It gets chilly by the lake after dark.',['16107 FM 2769, Leander','10 of us are booked']]]},
-{id:'sun',name:'Sunday, Dec 20',note:'Road trip to San Antonio for a winter wonderland in Texas: a world carved from ice, a slide made of ice, and snowball battles. Then pinball and Christmas lights on the way home.',c:'#c98f00',g:'#ffd24a',items:[
+{id:'sun',wx:['⛅','High 61° / Low 41°, partly cloudy','Cool and dry in San Antonio. Jacket weather for the lights walk, parka weather inside ICE!'],name:'Sunday, Dec 20',note:'Road trip to San Antonio for a winter wonderland in Texas: a world carved from ice, a slide made of ice, and snowball battles. Then pinball and Christmas lights on the way home.',c:'#c98f00',g:'#ffd24a',items:[
 ['9:30 am','d','Road trip to the JW Marriott in San Antonio (2 hours, with a little buffer)'],
 ['11:30 am','e','Arrive at the resort','Park, stretch our legs, and get the lay of the land. If we have time before ICE!, we can start on tubing or the scavenger hunt.','The resort is cashless. Have a card or phone ready.',['JW Marriott Hill Country, San Antonio']],
 ['12:30 pm','s','ICE! featuring Rudolph the Red-Nosed Reindeer','The main event! Step inside a giant frozen wonderland where the story of Rudolph comes to life in huge, glowing sculptures made entirely of ice. It’s so cold inside that they hand everyone a big parka at the door. See how many of your favorite characters you can spot.','We have two sets of tickets with two different barcodes. Bring both!',['Reindeer Ridge','!Bring both ticket barcodes','12 of us']],
@@ -101,7 +101,7 @@ const days=[
 ['6:00 pm','s','Pinballz arcade night','Flashing lights, ringing bells, and more arcade games and pinball machines than you can count. Grab dinner, load up a game card, and see who racks up the high score.',null,['Lake Creek, Austin']],
 ['7:15 pm','d','Drive to Georgetown'],
 ['7:45 pm','e','Christmas lights walk','If we still have energy, we’ll bundle up and stroll through the neighborhood’s Christmas lights on foot. Stop at every house, point out the inflatables, and vote on the best-decorated one.','Optional. Wear comfy shoes and a warm jacket.',['Georgetown']]]},
-{id:'mon',name:'Monday, Dec 21',note:'Pajamas on, carols up, presents open, and one last big hug before the airport.',c:'var(--blue)',g:'#6fb2ff',items:[
+{id:'mon',wx:['🌡️','High 65° / Low 48°','A mild day for PJs and presents. Grab a jacket for the evening airport run.'],name:'Monday, Dec 21',note:'Pajamas on, carols up, presents open, and one last big hug before the airport.',c:'var(--blue)',g:'#6fb2ff',items:[
 ['10:00 am','s','Holiday Pajama Jam at the Palace','Wear your coziest holiday PJs to the theater! Two Palace performers throw a Christmas sleepover party, and everyone gets to sing along and help them get ready for the big day. It’s 45 minutes of favorite holiday songs, plus a photo with Santa.','Perfect for ages 3 to 11, and grown-ups who still believe.',['206 W 2nd St, Georgetown','!Wear your PJs']],
 ['1:00 pm','s','Present time!','Everyone gathers around the tree for the moment we’ve all been waiting for. Paper flies, bows get stuck on heads, and somebody always says “it’s just what I wanted.”',null,['At home']],
 ['6:15 pm','d','Drive Mary Kate, Merritt and Evie to the airport'],
@@ -111,7 +111,7 @@ const row=([t,k,h,p,know,tags])=>{
   const where=tags&&tags[0]&&tags[0][0]!=='!'?tags[0]:'';
   return `<li class="ev"><span class="t">${t}</span><div${k==='s'?' class="big"':''}><h3>${k==='s'?'<span style="color:var(--red)">\u2605</span> ':''}${h}</h3>${p?`<p>${p}</p>`:''}${know?`<p class="know">${know}</p>`:''}${where?`<p class="know">Where: ${where}</p>`:''}</div></li>`;
 };
-document.getElementById('days').innerHTML=days.map(d=>`<section class="day pad" id="${d.id}"><div class="wrap"><div class="dayhead"><span class="dot" style="background:${d.c};--glow:${d.g}"></span><h2>${d.name}</h2></div><p class="daynote">${d.note}</p><ul class="list">${d.items.map(row).join('')}</ul></div></section>`).join('');
+document.getElementById('days').innerHTML=days.map(d=>`<section class="day pad" id="${d.id}"><div class="wrap"><div class="dayhead"><span class="dot" style="background:${d.c};--glow:${d.g}"></span><h2>${d.name}</h2></div><p class="daynote">${d.note}</p>${d.wx?`<div class="wx"><span class="i" aria-hidden="true">${d.wx[0]}</span><div><b>${d.wx[1]}</b><small>${d.wx[2]}</small></div></div>`:''}<ul class="list">${d.items.map(row).join('')}</ul></div></section>`).join('');
 
 }
 </script>
