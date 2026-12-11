@@ -106,6 +106,10 @@ const days=[
 {id:'mon',wx:['🌡️','High 65° / Low 48°','A mild day for PJs and presents. Grab a jacket for the evening airport run.'],name:'Monday, Dec 21',note:'Pajamas on, carols up, presents open, and one last big hug before the airport.',c:'var(--blue)',g:'#6fb2ff',items:[
 ['10:00 am','s','Holiday Pajama Jam at the Palace','Wear your coziest holiday PJs to the theater! Two Palace performers throw a Christmas sleepover party, and everyone gets to sing along and help them get ready for the big day. It’s 45 minutes of favorite holiday songs, plus a photo with Santa.','Perfect for ages 3 to 11, and grown-ups who still believe.',['206 W 2nd St, Georgetown','!Wear your PJs']],
 ['1:00 pm','s','Present time!','Everyone gathers around the tree for the moment we’ve all been waiting for. Paper flies, bows get stuck on heads, and somebody always says “it’s just what I wanted.”',null,['At home']],
+['4:30 pm','d','Drive to Hat Creek Burger Co. (load the travelers\u2019 bags into Mandy\u2019s car first)'],
+['4:45 pm','e','Send-off dinner at Hat Creek','Burgers, fries and shakes, plus a big playground so the kids can burn off energy before the flight. Order at the counter, no reservation needed.',null,['201 San Gabriel Village Blvd, Georgetown']],
+['5:45 pm','d','Drive to the Square'],
+['5:50 pm','e','Christmas lights on the Square','One last holiday stroll around the historic Georgetown Square, all lit up for Christmas. Snap a group photo before goodbyes.',null,['Georgetown Square']],
 ['6:15 pm','d','Mandy drives Mary Kate, Merritt, Evie and Sarah to the airport'],
 ['7:30 pm','e','See you soon!','Mary Kate, Merritt, Evie and Sarah all fly home on Southwest flight WN 396, which takes off at 9:40 pm. Safe travels, and thank you for coming. We loved every minute.',null,['Austin airport (AUS)']]]}];
 const who={
@@ -124,6 +128,8 @@ const who={
 'Christmas lights walk':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, RJ, Kara',
 'Holiday Pajama Jam at the Palace':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt',
 'Present time!':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
+'Send-off dinner at Hat Creek':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
+'Christmas lights on the Square':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'See you soon!':'Mandy, Sarah, Mary Kate, Evie, Merritt'};
 const row=([t,k,h,p,know,tags])=>{
   if(k==='d')return `<li class="drive"><span class="t">${t}</span><div>${car}<span>${h}</span></div></li>`;
