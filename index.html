@@ -93,7 +93,7 @@ const days=[
 ['7:00 pm','s','Holiday Lights on the Lake','We’re heading to Volente Beach on Lake Travis for Holiday Shores, an evening of holiday lights by the water. Bundle up, grab a hand to hold, and take it all in. It’s the perfect first-night tradition.','Our tickets are for the 7:00 time slot only, so we must be on time! Bring a jacket. It gets chilly by the lake after dark.',['16107 FM 2769, Leander','10 of us are booked']]]},
 {id:'sun',wx:['⛅','High 61° / Low 41°, partly cloudy','Cool and dry in San Antonio. Jacket weather for the lights walk, parka weather inside ICE!'],name:'Sunday, Dec 20',note:'Road trip to San Antonio for a winter wonderland in Texas: a world carved from ice, a slide made of ice, and snowball battles. Then pinball and Christmas lights on the way home.',c:'#c98f00',g:'#ffd24a',items:[
 ['9:30 am','d','Road trip to the JW Marriott in San Antonio (2 hours, with a little buffer)'],
-['11:30 am','e','Arrive at the resort','Park, stretch our legs, and get the lay of the land. If we have time before ICE!, we can start on tubing or the scavenger hunt.','The resort is cashless. Have a card or phone ready.',['JW Marriott Hill Country, San Antonio']],
+['11:30 am','e','Arrive at the resort','Park, stretch our legs, and get the lay of the land. If we have time before ICE!, we can start on tubing or the scavenger hunt.','Parking: the minivan (Garret, Ryan, Doss, Mary Kate, Evie, Merritt) and Oma and Opa\u2019s car (Oma, Opa, RJ, Kara) park at the resort. Mandy\u2019s truck (Mandy, Sarah) parks in the off-site lot and takes the shuttle to the Convention Entrance, so aim to get there by 11:15. Scan your parking pass on the way in and out. The resort is cashless, so have a card or phone ready.',['JW Marriott Hill Country, San Antonio']],
 ['12:30 pm','s','ICE! featuring Rudolph the Red-Nosed Reindeer','The main event! Step inside a giant frozen wonderland where the story of Rudolph comes to life in huge, glowing sculptures made entirely of ice. It’s so cold inside that they hand everyone a big parka at the door. See how many of your favorite characters you can spot.','Our tickets are for the 12:30 time slot only, so we must be on time! We have two sets of tickets with two different barcodes. Bring both!',['Reindeer Ridge','!Bring both ticket barcodes','12 of us']],
 ['1:30 pm','e','Lunch at the resort','Warm up with something hot after all that ice.'],
 ['2:30 pm','s','Snowball Build and Blast','Real snow in Texas! We get a bucket of fresh snow to pack into snowballs and launch at glowing light-up targets. Who has the best arm in the family? We’re about to find out.','One bucket, shared by everyone.',['Snow Factory']],
@@ -130,6 +130,7 @@ const who={
 'Present time!':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'Send-off dinner at Hat Creek':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'Christmas lights on the Square':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
+'Arrive at the resort':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'See you soon!':'Mandy, Sarah, Mary Kate, Evie, Merritt'};
 const row=([t,k,h,p,know,tags])=>{
   if(k==='d')return `<li class="drive"><span class="t">${t}</span><div>${car}<span>${h}</span></div></li>`;
