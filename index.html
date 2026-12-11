@@ -109,7 +109,7 @@ const days=[
 const row=([t,k,h,p,know,tags])=>{
   if(k==='d')return `<li class="drive"><span class="t">${t}</span><div>${car}<span>${h}</span></div></li>`;
   const where=tags&&tags[0]&&tags[0][0]!=='!'?tags[0]:'';
-  return `<li class="ev${k==='s'?' star':''}"><span class="t">${t}</span><div${k==='s'?' class="big"':''}><h3>${h}</h3>${p?`<p>${p}</p>`:''}${know?`<p class="know">${know}</p>`:''}${where?`<p class="know">Where: ${where}</p>`:''}</div></li>`;
+  return `<li class="ev"><span class="t">${t}</span><div><h3>${h}</h3>${p?`<p>${p}</p>`:''}${know?`<p class="know">${know}</p>`:''}${where?`<p class="know">Where: ${where}</p>`:''}</div></li>`;
 };
 document.getElementById('days').innerHTML=days.map(d=>`<section class="day pad" id="${d.id}"><div class="wrap"><div class="dayhead"><span class="dot" style="background:${d.c};--glow:${d.g}"></span><h2>${d.name}</h2></div><p class="daynote">${d.note}</p><ul class="list">${d.items.map(row).join('')}</ul></div></section>`).join('');
 
