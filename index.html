@@ -55,6 +55,7 @@ h2{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(32px,4.4vw,4
 @media(prefers-reduced-motion:reduce){.patch{transition:none}}
 </style>
 <style>body{margin:0}img{max-width:100%}.patch .f{display:block;margin-top:8px;padding-top:8px;border-top:2px dotted #e3c9c9;color:#14231c;font-size:14px;font-weight:800}.patch .f em{font-style:normal;font-size:20px;display:block;line-height:1.2}.wx{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 16px;max-width:640px}.wx .i{font-size:34px;line-height:1}.wx b{display:block;font-size:20px;font-weight:900}.wx small{display:block;font-size:15px;font-weight:700;color:var(--soft)}.who2{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:800;margin-top:10px;padding:4px 12px;border-radius:999px;background:light-dark(#e9f5ee,#173d28);color:var(--hl)}</style>
+<style>.patches{grid-template-columns:repeat(12,minmax(0,1fr));max-width:900px}.patch{grid-column:span 3}.patch:nth-child(n+5){grid-column:span 4}@media(max-width:600px){.patches{grid-template-columns:minmax(0,1fr)}.patch,.patch:nth-child(n+5){grid-column:auto}}</style>
 </head>
 <body>
 
@@ -62,13 +63,17 @@ h2{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(32px,4.4vw,4
   <div class="wrap">
     <svg class="flakes" width="160" height="34" viewBox="0 0 160 34" aria-hidden="true"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><g id="fl"><path d="M17 3V31M5 10L29 24M5 24L29 10"/></g><use href="#fl" x="63"/><use href="#fl" x="126"/></g></svg>
     <h1>Merry Brayes-mas</h1>
-    <p class="sub">Saturday, Dec 19 to Monday, Dec 21</p>
+    <p class="sub">Saturday, Dec 19 to Christmas Day</p>
     <nav class="patches" aria-label="Jump to a day">
       <a class="patch" href="#sat"><b>Saturday</b><span>Lasers and lake lights</span><span class="f"><em>🌧️ 56&deg; / 40&deg;</em>Showers</span></a>
       <a class="patch" href="#sun"><b>Sunday</b><span>ICE! and real snow</span><span class="f"><em>⛅ 61&deg; / 41&deg;</em>Partly cloudy</span></a>
       <a class="patch" href="#mon"><b>Monday</b><span>PJs and presents</span><span class="f"><em>🌡️ 65&deg; / 48&deg;</em>Mild</span></a>
+      <a class="patch" href="#tue"><b>Tuesday</b><span>Peppermint and rides</span></a>
+      <a class="patch" href="#wed"><b>Wednesday</b><span>Santa’s Ranch road trip</span></a>
+      <a class="patch" href="#thu"><b>Christmas Eve</b><span>Pageant, gifts and midnight mass</span></a>
+      <a class="patch" href="#fri"><b>Christmas Day</b><span>Santa came!</span></a>
     </nav>
-    <p class="who">We are SO glad you're here! Three days, one ice slide, a whole lot of twinkle lights, and presents at the end. Here's the plan.</p>
+    <p class="who">We are SO glad you're here! One ice slide, a night of peppermint lights, a drive through a ranch full of twinkle lights, a Christmas Eve to remember, and Christmas morning at last. Here's the plan.</p>
   </div>
 </header>
 
@@ -112,7 +117,32 @@ const days=[
 ['5:45 pm','d','Drive to the Square'],
 ['5:50 pm','e','Christmas lights on the Square','One last holiday stroll around the historic Georgetown Square, all lit up for Christmas. Snap a group photo before goodbyes.',null,['Georgetown Square']],
 ['6:15 pm','d','Mandy drives Mary Kate, Merritt, Evie and Sarah to the airport'],
-['7:30 pm','e','See you soon!','Mary Kate, Merritt, Evie and Sarah all fly home on Southwest flight WN 396, which takes off at 9:40 pm. Safe travels, and thank you for coming. We loved every minute.',null,['Austin airport (AUS)']]]}];
+['7:30 pm','e','See you soon!','Mary Kate, Merritt, Evie and Sarah all fly home on Southwest flight WN 396, which takes off at 9:40 pm. Safe travels, and thank you for coming. We loved every minute.',null,['Austin airport (AUS)']]]},
+{id:'tue',name:'Tuesday, Dec 22',note:'The minivan goes back at noon, then we head to Circuit of The Americas for an evening of candy-cane lights and theme park rides.',c:'var(--red)',g:'#ff5a6a',items:[
+['12:00 pm','e','Return the rental minivan','Garret and Ryan drop the minivan back at Enterprise. Top off the gas first if the rental asks for it.',null,['Enterprise, 503 Leander Rd Ste 2, Georgetown']],
+['4:10 pm','d','Drive to COTALAND in two cars: Mandy’s truck plus one of ours (about 50 minutes)'],
+['5:00 pm','s','Peppermint in the Park','COTALAND turns into a peppermint wonderland, with holiday lights everywhere and the theme park rides running after dark. Ride the rides, sip something warm, and soak up the glow.','Bring a jacket. It gets breezy out at the track after sunset.',['COTALAND, 9201 Circuit of The Americas Blvd, Austin']],
+['7:00 pm','d','Drive home to Georgetown']]},
+{id:'wed',name:'Wednesday, Dec 23',note:'Road trip south to Santa’s Ranch, a drive-through Texas Christmas with a tunnel of lights, then dinner in New Braunfels.',c:'#c98f00',g:'#ffd24a',items:[
+['5:00 pm','d','Road trip to Santa’s Ranch in New Braunfels (about 1 hour 15 minutes on I-35)'],
+['6:15 pm','s','Santa’s Ranch','Roll down the windows and cruise through a giant ranch covered in Christmas lights, including a tunnel of lights you drive right through. Crank up the Christmas music and count the reindeer.','One ticket covers one car, so all five of us ride together.',['9561 IH 35 N, New Braunfels']],
+['7:30 pm','e','Dinner in New Braunfels or Gruene','Grab a bite before the drive home.',null,['New Braunfels']],
+['8:30 pm','d','Drive home to Georgetown']]},
+{id:'thu',name:'Thursday, Dec 24: Christmas Eve',note:'Doss takes the stage in the Christmas pageant, we feast on Texas BBQ at home, open gifts around the tree, then end the night at midnight mass.',c:'var(--blue)',g:'#6fb2ff',items:[
+['3:00 pm','e','Pick up the BBQ','Garret grabs our True Texas BBQ order and gets it in the fridge before church.',null,['H-E-B, 1010 W University Ave, Georgetown']],
+['4:30 pm','e','Arrive at Grace Central','Doss gets into costume for the pageant while we grab good seats.',null,['Grace Episcopal Church, 1314 E University Ave, Georgetown']],
+['5:00 pm','s','Christmas pageant','Angels, shepherds, Mary and Joseph, and our own Doss in the Christmas story. Have your phones ready for photos and your tissues ready for happy tears.',null,['Grace Central']],
+['6:15 pm','d','Home, and the BBQ goes in the oven'],
+['6:45 pm','s','Christmas Eve BBQ dinner','Brisket and all the fixings around our own table. Slow down, dig in, and enjoy being together.',null,['At home']],
+['7:45 pm','s','Christmas Eve gifts','Gather around the tree and open a few gifts together before church. A little taste of Christmas morning, one night early.',null,['At home']],
+['8:45 pm','d','Garret heads back to church (needs to be there at 9:00)'],
+['9:30 pm','d','Everyone else heads to church'],
+['10:00 pm','s','Midnight mass','Candles, carols and the Christmas story by candlelight. A peaceful way to welcome Christmas Day.',null,['Grace Central']]]},
+{id:'fri',name:'Friday, Dec 25: Christmas Day',note:'Santa came! Stockings, presents, pajamas all day, and nowhere we have to be.',c:'#0f6b3f',g:'#3fd08a',items:[
+['8:00 am','s','Christmas morning!','Tiptoe out to the tree to see what Santa left. Stockings first, then presents, one at a time so everyone gets to watch. Coffee for the grown-ups, who got home late from midnight mass.','PJs required.',['At home']],
+['10:30 am','e','Christmas brunch','A big, slow breakfast around the table while the wrapping paper piles up in the corner.',null,['At home']],
+['1:00 pm','e','Cozy afternoon','Play with the new toys, watch a Christmas movie, and sneak in a nap.',null,['At home']],
+['5:30 pm','e','Christmas Eve leftovers','BBQ round two! Nobody cooks on Christmas. Raid the fridge and build your own plate.',null,['At home']]]}];
 const who={
 'Mary Kate, Merritt and Evie land!':'Garret, Ryan, Doss, Mary Kate, Merritt, Evie',
 'Welcome breakfast at Waffle House':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt',
@@ -133,7 +163,21 @@ const who={
 'Christmas lights on the Square':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'Arrive at the resort':'Garret, Ryan, Doss, Mary Kate, Evie, Merritt, Sarah, Mandy, Oma, Opa, RJ, Kara',
 'Pick up the rental minivan':'Garret, Ryan',
-'See you soon!':'Mandy, Sarah, Mary Kate, Evie, Merritt'};
+'See you soon!':'Mandy, Sarah, Mary Kate, Evie, Merritt',
+'Pick up the BBQ':'Garret',
+'Return the rental minivan':'Garret, Ryan',
+'Peppermint in the Park':'Garret, Ryan, Doss, Mandy, RJ, Kara',
+'Santa’s Ranch':'Garret, Ryan, Doss, RJ, Kara',
+'Dinner in New Braunfels or Gruene':'Garret, Ryan, Doss, RJ, Kara',
+'Arrive at Grace Central':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas pageant':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas Eve BBQ dinner':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas Eve gifts':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Midnight mass':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas morning!':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas brunch':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Cozy afternoon':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
+'Christmas Eve leftovers':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa'};
 const row=([t,k,h,p,know,tags])=>{
   if(k==='d')return `<li class="drive"><span class="t">${t}</span><div>${car}<span>${h}</span></div></li>`;
   const where=tags&&tags[0]&&tags[0][0]!=='!'?tags[0]:'';

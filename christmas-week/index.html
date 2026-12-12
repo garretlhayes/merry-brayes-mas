@@ -2,132 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Merry Brayes-mas: Christmas week</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1f17);--ink:light-dark(#14231c,#f3f1ea);--soft:light-dark(#5a6a62,#b9c4bd);--red:#d62839;--pine:#0f5b3a;--pine2:#0a4029;--gold:#f5b700;--blue:#2f7fd8;--card:light-dark(#fff7f2,#12301f);--line:light-dark(#f0dcd4,#21482f);--hl:light-dark(#0f5b3a,#5fd39a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1100px;margin:0 auto}
-.hero{position:relative;background:#b3132b;color:#fff;text-align:center;padding-block:70px 74px}
-.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;height:34px;background:radial-gradient(circle at 50% 50%,#fff 0 5px,transparent 6px) 0 0/34px 34px,linear-gradient(135deg,#0f6b3f 25%,transparent 25%) 0 0/34px 34px,linear-gradient(225deg,#0f6b3f 25%,transparent 25%) 0 0/34px 34px,#f6f1e7}
-.hero::before{top:0}.hero::after{bottom:0}
-.flakes{display:block;margin:0 auto 10px}
-h1{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(48px,8.5vw,92px);line-height:1;margin:0}
-.sub{font-size:19px;font-weight:800;margin:10px 0 0;color:#ffe3a3}
-.patches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:720px;margin:26px auto 0}
-.patch{display:block;text-decoration:none;color:#b3132b;background:#fff;border:3px dashed #0f6b3f;border-radius:12px;padding:10px 12px;transition:transform .15s}
-.patch:hover,.patch:focus-visible{transform:translateY(-3px);outline:none}
-.patch b{display:block;font-size:22px;line-height:1.1;font-weight:900}
-.patch span{font-size:14px;font-weight:800;color:#14231c}
-.who{margin:24px auto 0;font-size:18px;font-weight:700;color:#fff;max-width:640px}
-.day{padding-block:clamp(30px,4vw,56px)}
-.day+.day{border-top:3px dashed var(--line)}
-.dayhead{display:flex;align-items:center;gap:14px;margin-bottom:6px}
-.dot{width:48px;height:48px;border-radius:50%;flex:none;position:relative;margin-top:16px;box-shadow:0 0 18px var(--glow);background-image:radial-gradient(circle at 32% 30%,rgba(255,255,255,.75) 0 5px,rgba(255,255,255,0) 12px)!important}
-.dot::before{content:"";position:absolute;top:-9px;left:16px;width:16px;height:11px;border-radius:3px;background:#8a8f8c}
-.dot::after{content:"";position:absolute;top:-16px;left:19px;width:10px;height:10px;border:2.5px solid #8a8f8c;border-radius:50%;box-sizing:border-box}
-h2{font-family:"Lilita One",cursive;font-weight:400;font-size:clamp(32px,4.4vw,44px);line-height:1;margin:0}
-.daynote{font-weight:700;margin:4px 0 18px;font-size:18px;max-width:760px}
-.list{list-style:none;margin:0;padding:0}
-.ev{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:4px 18px;padding:14px 0;border-bottom:1px solid var(--line)}
-.ev:last-child{border-bottom:0}
-.t{font-weight:900;font-size:22px;color:var(--red);white-space:nowrap;line-height:1.2;font-variant-numeric:tabular-nums}
-.ev h3{margin:0;font-size:21px;line-height:1.25;font-weight:900}
-.ev p{margin:6px 0 0;max-width:70ch}
-.ev p.know{font-size:15px;color:var(--soft);font-weight:700}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tag{font-size:14px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--card);border:1.5px solid var(--line)}
-.tag.must{background:var(--gold);border-color:var(--gold);color:#2a1d00}
-.star .t{color:var(--hl)}
-.big{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 18px;margin:6px 0}
-.big h3{font-size:24px}
-.drive{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:0 18px;padding:8px 0;color:var(--soft);font-size:15px;font-weight:700;border-bottom:1px solid var(--line)}
-.drive .t{font-size:15px;color:var(--soft)}
-.drive div{display:flex;align-items:center;gap:8px}
-.drive svg{flex:none}
-.foot{padding-block:28px 40px;color:var(--soft);font-size:14px;text-align:center}
-@media(max-width:600px){.ev,.drive{grid-template-columns:minmax(0,1fr)}.t{font-size:19px}.patches{grid-template-columns:minmax(0,1fr);gap:12px}.big{padding:14px}}
-@media(prefers-reduced-motion:reduce){.patch{transition:none}}
-</style>
-<style>.patches{grid-template-columns:repeat(2,minmax(0,1fr))}body{margin:0}img{max-width:100%}.patch .f{display:block;margin-top:8px;padding-top:8px;border-top:2px dotted #e3c9c9;color:#14231c;font-size:14px;font-weight:800}.patch .f em{font-style:normal;font-size:20px;display:block;line-height:1.2}.wx{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 16px;max-width:640px}.wx .i{font-size:34px;line-height:1}.wx b{display:block;font-size:20px;font-weight:900}.wx small{display:block;font-size:15px;font-weight:700;color:var(--soft)}.who2{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:800;margin-top:10px;padding:4px 12px;border-radius:999px;background:light-dark(#e9f5ee,#173d28);color:var(--hl)}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Brayes-mas</title>
+<meta http-equiv="refresh" content="0; url=../#tue">
+<link rel="canonical" href="../">
+<script>location.replace('../#tue')</script>
 </head>
 <body>
-
-<header class="hero pad">
-  <div class="wrap">
-    <svg class="flakes" width="160" height="34" viewBox="0 0 160 34" aria-hidden="true"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><g id="fl"><path d="M17 3V31M5 10L29 24M5 24L29 10"/></g><use href="#fl" x="63"/><use href="#fl" x="126"/></g></svg>
-    <h1>Merry Brayes-mas</h1>
-    <p class="sub">Christmas week: Tuesday, Dec 22 to Christmas Day</p>
-    <nav class="patches" aria-label="Jump to a day">
-      <a class="patch" href="#tue"><b>Tuesday</b><span>Peppermint and rides</span></a>
-      <a class="patch" href="#wed"><b>Wednesday</b><span>Santa’s Ranch road trip</span></a>
-      <a class="patch" href="#thu"><b>Christmas Eve</b><span>Pageant, gifts and midnight mass</span></a>
-      <a class="patch" href="#fri"><b>Christmas Day</b><span>Santa came!</span></a>
-    </nav>
-    <p class="who">The countdown is on! A night of rides and peppermint lights, a drive through a ranch full of twinkle lights, a Christmas Eve to remember, and Christmas morning at last. Here's the plan.</p>
-  </div>
-</header>
-
-<main id="days"></main>
-<p class="foot pad">Drive times are estimates, so check Maps before heading out. Looking for Dec 19 to 21? <a href="../" style="color:inherit;font-weight:800">See the weekend plan</a>. Merry Christmas!</p>
-
-<script>
-{
-const car='<svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M3 7l2.5-4.5h9L18 7h2v4h-2.2a2.2 2.2 0 0 1-4.4 0H8.6a2.2 2.2 0 0 1-4.4 0H2V7z" fill="currentColor"/></svg>';
-const days=[
-{id:'tue',name:'Tuesday, Dec 22',note:'The minivan goes back at noon, then we head to Circuit of The Americas for an evening of candy-cane lights and theme park rides.',c:'var(--red)',g:'#ff5a6a',items:[
-['12:00 pm','e','Return the rental minivan','Garret and Ryan drop the minivan back at Enterprise. Top off the gas first if the rental asks for it.',null,['Enterprise, 503 Leander Rd Ste 2, Georgetown']],
-['4:10 pm','d','Drive to COTALAND in two cars: Mandy’s truck plus one of ours (about 50 minutes)'],
-['5:00 pm','s','Peppermint in the Park','COTALAND turns into a peppermint wonderland, with holiday lights everywhere and the theme park rides running after dark. Ride the rides, sip something warm, and soak up the glow.','Bring a jacket. It gets breezy out at the track after sunset.',['COTALAND, 9201 Circuit of The Americas Blvd, Austin']],
-['7:00 pm','d','Drive home to Georgetown']]},
-{id:'wed',name:'Wednesday, Dec 23',note:'Road trip south to Santa’s Ranch, a drive-through Texas Christmas with a tunnel of lights, then dinner in New Braunfels.',c:'#c98f00',g:'#ffd24a',items:[
-['5:00 pm','d','Road trip to Santa’s Ranch in New Braunfels (about 1 hour 15 minutes on I-35)'],
-['6:15 pm','s','Santa’s Ranch','Roll down the windows and cruise through a giant ranch covered in Christmas lights, including a tunnel of lights you drive right through. Crank up the Christmas music and count the reindeer.','One ticket covers one car, so all five of us ride together.',['9561 IH 35 N, New Braunfels']],
-['7:30 pm','e','Dinner in New Braunfels or Gruene','Grab a bite before the drive home.',null,['New Braunfels']],
-['8:30 pm','d','Drive home to Georgetown']]},
-{id:'thu',name:'Thursday, Dec 24: Christmas Eve',note:'Doss takes the stage in the Christmas pageant, we feast on Texas BBQ at home, open gifts around the tree, then end the night at midnight mass.',c:'var(--blue)',g:'#6fb2ff',items:[
-['3:00 pm','e','Pick up the BBQ','Garret grabs our True Texas BBQ order and gets it in the fridge before church.',null,['H-E-B, 1010 W University Ave, Georgetown']],
-['4:30 pm','e','Arrive at Grace Central','Doss gets into costume for the pageant while we grab good seats.',null,['Grace Episcopal Church, 1314 E University Ave, Georgetown']],
-['5:00 pm','s','Christmas pageant','Angels, shepherds, Mary and Joseph, and our own Doss in the Christmas story. Have your phones ready for photos and your tissues ready for happy tears.',null,['Grace Central']],
-['6:15 pm','d','Home, and the BBQ goes in the oven'],
-['6:45 pm','s','Christmas Eve BBQ dinner','Brisket and all the fixings around our own table. Slow down, dig in, and enjoy being together.',null,['At home']],
-['7:45 pm','s','Christmas Eve gifts','Gather around the tree and open a few gifts together before church. A little taste of Christmas morning, one night early.',null,['At home']],
-['8:45 pm','d','Garret heads back to church (needs to be there at 9:00)'],
-['9:30 pm','d','Everyone else heads to church'],
-['10:00 pm','s','Midnight mass','Candles, carols and the Christmas story by candlelight. A peaceful way to welcome Christmas Day.',null,['Grace Central']]]},
-{id:'fri',name:'Friday, Dec 25: Christmas Day',note:'Santa came! Stockings, presents, pajamas all day, and nowhere we have to be.',c:'#0f6b3f',g:'#3fd08a',items:[
-['8:00 am','s','Christmas morning!','Tiptoe out to the tree to see what Santa left. Stockings first, then presents, one at a time so everyone gets to watch. Coffee for the grown-ups, who got home late from midnight mass.','PJs required.',['At home']],
-['10:30 am','e','Christmas brunch','A big, slow breakfast around the table while the wrapping paper piles up in the corner.',null,['At home']],
-['1:00 pm','e','Cozy afternoon','Play with the new toys, watch a Christmas movie, and sneak in a nap.',null,['At home']],
-['5:30 pm','e','Christmas Eve leftovers','BBQ round two! Nobody cooks on Christmas. Raid the fridge and build your own plate.',null,['At home']]]}];
-const who={
-'Pick up the BBQ':'Garret',
-'Return the rental minivan':'Garret, Ryan',
-'Peppermint in the Park':'Garret, Ryan, Doss, Mandy, RJ, Kara',
-'Santa’s Ranch':'Garret, Ryan, Doss, RJ, Kara',
-'Dinner in New Braunfels or Gruene':'Garret, Ryan, Doss, RJ, Kara',
-'Arrive at Grace Central':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas pageant':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas Eve BBQ dinner':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas Eve gifts':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Midnight mass':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas morning!':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas brunch':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Cozy afternoon':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa',
-'Christmas Eve leftovers':'Garret, Ryan, Doss, RJ, Kara, Oma, Opa'};
-const row=([t,k,h,p,know,tags])=>{
-  if(k==='d')return `<li class="drive"><span class="t">${t}</span><div>${car}<span>${h}</span></div></li>`;
-  const where=tags&&tags[0]&&tags[0][0]!=='!'?tags[0]:'';
-  return `<li class="ev"><span class="t">${t}</span><div${k==='s'?' class="big"':''}><h3>${k==='s'?'<span style="color:var(--red)">★</span> ':''}${h}</h3>${p?`<p>${p}</p>`:''}${know?`<p class="know">${know}</p>`:''}${where?`<p class="know">Where: ${where}</p>`:''}${who[h]?`<span class="who2">\u{1F465} ${who[h]}</span>`:''}</div></li>`;
-};
-document.getElementById('days').innerHTML=days.map(d=>`<section class="day pad" id="${d.id}"><div class="wrap"><div class="dayhead"><span class="dot" style="background:${d.c};--glow:${d.g}"></span><h2>${d.name}</h2></div><p class="daynote">${d.note}</p><ul class="list">${d.items.map(row).join('')}</ul></div></section>`).join('');
-
-}
-</script>
+<p>The Christmas plan is all on one page now. <a href="../#tue">Go to the plan</a>.</p>
 </body>
 </html>
